@@ -1,0 +1,20 @@
+{
+  "name": "learning-npm",
+  "version": "1.0.0",
+  "description": "I just started learning npm",
+  "homepage": "https://github.com/Charzy-1/npm-tutorial#readme",
+  "bugs": {
+    "url": "https://github.com/Charzy-1/npm-tutorial/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Charzy-1/npm-tutorial.git"
+  },
+  "license": "ISC",
+  "author": "Charzy",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
